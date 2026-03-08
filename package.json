@@ -5,8 +5,8 @@
   "main": "backend/src/server.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node backend/src/server.js",
-    "dev": "nodemon backend/src/server.js",
+    "start": "node init && node backend/src/server.js",
+    "dev": "node init && nodemon backend/src/server.js",
     "test": "node backend/tests/api.test.js"
   },
   "engines": {
